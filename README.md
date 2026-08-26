@@ -270,21 +270,23 @@ https://khalid-portfolio-c6rt.vercel.app/
 
 # 💡 Currently Interested In
 
-☁️ Cloud Engineering
-🔐 Cybersecurity
-🛡️ Cloud Security
-☸️ Kubernetes
-🐳 Docker
-⚙️ DevOps
-🧩 Microservices
-💻 Software Engineering
-🌐 Remote Engineering Opportunities
+- ☁️ Cloud Engineering
+- 🔐 Cybersecurity
+- 🛡️ Cloud Security
+- ☸️ Kubernetes
+- 🐳 Docker
+- ⚙️ DevOps
+- 🧩 Microservices
+- 💻 Software Engineering
+- 🌐 Remote Engineering Opportunities
 
 ---
 
 <p align="center">
 Thanks for visiting my profile! 👋
+  
 Feel free to explore my repositories and check out my portfolio.
+  
 ⭐ If you find one of my projects interesting, don't hesitate to give it a star!
 </p> 
 
