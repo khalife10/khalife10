@@ -284,9 +284,11 @@ https://khalid-portfolio-c6rt.vercel.app/
 
 <p align="center">
 Thanks for visiting my profile! 👋
-  
+</p> 
+<p align="center">  
 Feel free to explore my repositories and check out my portfolio.
-  
+</p> 
+<p align="center">
 ⭐ If you find one of my projects interesting, don't hesitate to give it a star!
 </p> 
 
