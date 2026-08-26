@@ -231,22 +231,26 @@ A backend application implementing CRUD operations and database integration.
 ---
 
 
-## My approach focuses on building solutions that are:
+# My approach focuses on building solutions that are:
 
-🔒 Secure
-📈 Scalable
-⚡ Reliable
-🧩 Maintainable
-☁️ Cloud-ready
-📚 Education
+- 🔒 Secure
+- 📈 Scalable
+- ⚡ Reliable
+- 🧩 Maintainable
+- ☁️ Cloud-ready
+- 📚 Education
 
-## 🎓 Engineering Degree in Computer Science
+---
+
+# 🎓 Engineering Degree in Computer Science
 
 ###  Specialization:
 
 Cloud Computing & Data Security
 
 🌐 Bachelor's Degree / License in Network & Telecommunications
+
+---
 
 # 🌐 Portfolio
 
@@ -256,11 +260,16 @@ Want to know more about my projects and experience?
 
 https://khalid-portfolio-c6rt.vercel.app/
 
+---
+
 # 📫 Connect With Me
 
 <p align="left"> <a href="https://github.com/khalife10"> <img src="https://img.shields.io/badge/GitHub-khalife10-181717?style=for-the-badge&logo=github"/> </a> <a href="https://khalid-portfolio-c6rt.vercel.app/"> <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel"/> </a> </p>
 
-💡 Currently Interested In
+---
+
+# 💡 Currently Interested In
+
 ☁️ Cloud Engineering
 🔐 Cybersecurity
 🛡️ Cloud Security
@@ -271,12 +280,12 @@ https://khalid-portfolio-c6rt.vercel.app/
 💻 Software Engineering
 🌐 Remote Engineering Opportunities
 
+---
+
 <p align="center">
-
 Thanks for visiting my profile! 👋
-
 Feel free to explore my repositories and check out my portfolio.
-
 ⭐ If you find one of my projects interesting, don't hesitate to give it a star!
+</p> 
 
-</p> ```
+---
