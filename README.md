@@ -107,28 +107,6 @@ I enjoy designing and building reliable applications, cloud-native infrastructur
 
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=khalife10&show_icons=true&theme=radical&hide_border=true" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khalife10&layout=compact&theme=radical&hide_border=true" height="170"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=khalife10&theme=radical&hide_border=true"/>
-
-</p>
-
----
-
 # 🚀 Featured Projects
 
 ## 🔐 Securing Microservices on Kubernetes
@@ -252,27 +230,6 @@ A backend application implementing CRUD operations and database integration.
 
 ---
 
-# 🏗️ Architecture & Engineering
-
-I'm particularly interested in designing systems that combine:
-
-```text
-Software Development
-        │
-        ▼
-   Microservices
-        │
-        ▼
-    Containers
-        │
-        ▼
-    Kubernetes
-        │
-        ▼
- Cloud Infrastructure
-        │
-        ▼
-Security & Monitoring
 
 ## My approach focuses on building solutions that are:
 
@@ -285,13 +242,13 @@ Security & Monitoring
 
 ## 🎓 Engineering Degree in Computer Science
 
-# Specialization:
+###  Specialization:
 
 Cloud Computing & Data Security
 
 🌐 Bachelor's Degree / License in Network & Telecommunications
 
-## 🌐 Portfolio
+# 🌐 Portfolio
 
 Want to know more about my projects and experience?
 
@@ -299,7 +256,7 @@ Want to know more about my projects and experience?
 
 https://khalid-portfolio-c6rt.vercel.app/
 
-## 📫 Connect With Me
+# 📫 Connect With Me
 
 <p align="left"> <a href="https://github.com/khalife10"> <img src="https://img.shields.io/badge/GitHub-khalife10-181717?style=for-the-badge&logo=github"/> </a> <a href="https://khalid-portfolio-c6rt.vercel.app/"> <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel"/> </a> </p>
 
